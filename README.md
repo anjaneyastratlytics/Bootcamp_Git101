@@ -36,3 +36,6 @@ First change on clone
 
 ## Chapter 6 Practice: Branch-based Workflow
 Customer email cleaning should trim whitespace and convert emails to lowercase before downstream matching.
+
+## Chapter 7 Practice: Safe Recovery
+Dummy edit
