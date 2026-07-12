@@ -23,3 +23,5 @@ tmp/
 Thumbs.db
 .vscode/
 .idea/
+labs/ch08-repo-hygiene/bad-repo-example/data/raw/raw_orders_sample.csv
+labs/ch08-repo-hygiene/bad-repo-example/env_example_bad.txt
